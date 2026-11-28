@@ -88,6 +88,12 @@ input {
     position x=2560 y=0
     variable-refresh-rate
 }
+output "DP-3" {
+    scale 1.25
+    mode "2560x1440@197.998"
+    position x=2560 y=0
+    variable-refresh-rate
+}
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Layout
