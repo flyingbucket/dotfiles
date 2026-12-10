@@ -119,20 +119,22 @@ binds {
     Mod+Ctrl+End  { move-column-to-last; }
 
     // === Monitor Navigation ===
-    Mod+Ctrl+Left  { focus-monitor-left; }
-    //Mod+Ctrl+Down  { focus-monitor-down; }
-    //Mod+Ctrl+Up    { focus-monitor-up; }
-    Mod+Ctrl+Right { focus-monitor-right; }
-    // Mod+Ctrl+Shift+H     { focus-monitor-left; }
-    // Mod+Ctrl+Shift+J     { focus-monitor-down; }
-    // Mod+Ctrl+Shift+K     { focus-monitor-up; }
-    // Mod+Ctrl+Shift+L     { focus-monitor-right; }
+    Mod+Ctrl+H { focus-monitor-left; }
+    Mod+Ctrl+J { focus-monitor-down; }
+    Mod+Ctrl+K { focus-monitor-up; }
+    Mod+Ctrl+L { focus-monitor-right; }
 
     // === Move to Monitor ===
-    Mod+Shift+Ctrl+Left  { move-column-to-monitor-left; }
-    Mod+Shift+Ctrl+Down  { move-column-to-monitor-down; }
-    Mod+Shift+Ctrl+Up    { move-column-to-monitor-up; }
-    Mod+Shift+Ctrl+Right { move-column-to-monitor-right; }
+    Mod+Ctrl+Alt+H { move-column-to-monitor-left; }
+    Mod+Ctrl+Alt+J { move-column-to-monitor-down; }
+    Mod+Ctrl+Alt+K { move-column-to-monitor-up; }
+    Mod+Ctrl+Alt+L { move-column-to-monitor-right; }
+
+    // === Move Workspace to Monitor ===
+    Mod+Ctrl+Shift+H { move-workspace-to-monitor-left; }
+    Mod+Ctrl+Shift+J { move-workspace-to-monitor-down; }
+    Mod+Ctrl+Shift+K { move-workspace-to-monitor-up; }
+    Mod+Ctrl+Shift+L { move-workspace-to-monitor-right; }
 
     // === Workspace Navigation ===
     Mod+J              { focus-workspace-down; }
