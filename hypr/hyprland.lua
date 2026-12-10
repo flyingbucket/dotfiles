@@ -19,8 +19,8 @@ hl.config({
 		col = {
 			active_border = "0xfff6f5f4",
 		},
-		gaps_in = 10,
-		gaps_out = 10,
+		gaps_in = 20,
+		gaps_out = 20,
 		border_size = 2,
 		layout = "scrolling",
 	},
@@ -55,7 +55,7 @@ hl.config({
 		shadow = {
 			enabled = true,
 			range = 30,
-			render_power = 5,
+			render_power = 2,
 			offset = "0 5",
 			color = "rgba(00000070)",
 		},
